@@ -1,4 +1,4 @@
-# 🔢 Conversor de Bases Numéricas
+# Conversor de Bases Numéricas
 
 Aplicativo feito em Python com CustomTkinter para converter números entre:
 
@@ -6,7 +6,7 @@ Aplicativo feito em Python com CustomTkinter para converter números entre:
 - Decimal
 - Hexadecimal
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 - Interface moderna
 - Conversão em tempo real
