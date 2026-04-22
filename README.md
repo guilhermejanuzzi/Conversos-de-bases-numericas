@@ -12,9 +12,3 @@ Aplicativo feito em Python com CustomTkinter para converter números entre:
 - Conversão em tempo real
 - Histórico
 - Copiar resultado
-
-## 📦 Instalação
-
-```bash
-pip install -r requirements.txt
-python app.py
